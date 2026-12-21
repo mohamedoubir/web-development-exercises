@@ -1,0 +1,86 @@
+p{
+    height: 50px;
+    background-color: chocolate;
+    position: relative;
+}
+p::before{
+    content: '';
+    background-color: chartreuse;
+    width: 100%;
+    height: 5px;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+
+
+
+p:first-child{
+    color: rgb(221, 34, 181);
+}
+p:last-child{
+    color: blueviolet;
+    font-family: Georgia, 'Times New Roman', Times;
+    font-size: 60px;
+
+}
+h1:first-of-type{
+    color: red;
+}
+h2:last-of-type{
+    color: fuchsia;
+}
+li:nth-child(3){
+    color: brown;
+}
+li:nth-child(even){      /* اعداد زوجية */
+    color: blue;
+}
+li:nth-child(odd){      /* اعداد فردية */
+    font-size: 40px;
+}
+li:nth-last-child(1){
+    font-style: italic;
+    color: forestgreen;
+    font-weight: 700;
+}
+h3:only-child{
+    color: yellow;
+}
+
+
+.TEST3{
+    background-color: rgb(255, 217, 0);
+}
+.TEST1{
+    color: blue;
+}
+.TEST2{
+    font-size: 30px;
+}
+div P.test{
+    text-align: center;
+    color: olive;
+    font-size: 27px;
+}
+
+div h5.test{
+    background-color: black;
+    color: white;
+}
+
+main>h6{
+    color: blanchedalmond;
+    background-color: cornflowerblue;
+}
+
+article + span{
+    position: absolute;
+    right: 0px;
+}
+
+nav~label{
+    color: darkgoldenrod;
+    
+}

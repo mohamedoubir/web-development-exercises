@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f1f1f1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10PX;
+}
+header h1,p{
+    color: darkorange;
+}
+nav{
+    display: flex;
+    gap: 12PX;
+    justify-content: center;
+    align-items: center;
+    margin: 15px;
+}
+nav a{
+    text-decoration: none;
+    color:gray;
+
+}
+main img{
+    width: 100%;
+}

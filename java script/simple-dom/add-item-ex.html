@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    .highlight { color: darkgreen; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <h2 id="heading">Item List</h2>
+  <button id="add-btn">Add Item</button>
+  <div id="item-div"></div>
+
+  <script>
+    // 1. SELECT
+    const btn = document.getElementById('add-btn');
+    const list = document.getElementById('item-div');
+    let itemCount = 1;
+
+    // 2. LISTEN
+    btn.addEventListener('click', () => {
+      // 3. CREATE
+      const newItem = document.createElement('h1');
+      newItem.textContent = `Item ${itemCount}`;
+      newItem.classList.add('highlight');
+
+      // 4. ATTACH
+    list.appendChild(newItem);
+    itemCount++
+
+    });
+  </script>
+</body>
+</html>

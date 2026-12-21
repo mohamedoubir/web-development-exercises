@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <form action="register.php" method="post">
+            <table border="1px" style="border-collapse: collapse;">
+                <tr>
+                    <td>
+                        <label for="nom">NOM</label>
+                    </td>
+                    <td>
+                        <input type="text" id="nom">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="prenom">PRENOM</label>
+                    </td>
+                    <td>
+                        <input type="text" id="prenom">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="sexe">sexe</label>
+                    </td>
+                    <td>
+                        <input type="radio" id="femenin" name="genre">
+                        <label for="femme">femme</label>
+                        
+                        <input type="radio" id="homme" name="genre">
+                        <label for="homme">homme</label>
+                        
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="date">DATE DE NAISSANCE</label>
+                    </td>
+                    <td>
+                        <input type="date" id="date">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="niveau">NIVEAU D'ETUDE</label>
+                    </td>
+                    <td>
+                        <select name="niv" id="niveau">
+                            <option value="1ER-ANNE">1ER-ANNE</option>
+                            <option value="2em-ANNE">2em-ANNE</option>
+                            <option value="3em-ANNE">3em-ANNE</option>
+
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="specialite">specialite</label>
+                    </td>
+                    <td>
+                        <input type="text" id="specialite">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="tel">telephone</label>
+                    </td>
+                    <td>
+                        <input type="tel"  id="tel">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="email">email</label>
+                    </td>
+                    <td>
+                        <input type="email"  id="email">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="url">site web personnel</label>
+                    </td>
+                    <td>
+                        <input type="url"  id="url">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="adresse">adresse</label>
+                    </td>
+                    <td>
+                        <textarea rows="3"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="file">photo</label>
+                    </td>
+                    <td>
+                        <input type="file"  id="tel">
+                    </td>
+                </tr>
+            </table>
+            <button type="submit">envoyer</button>
+
+        </form>
+
+    
+    </body>
+</html>

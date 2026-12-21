@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .u{
+            color: rgb(243, 34, 6);
+        }
+        
+    </style>
+</head>
+<body>
+    <form action="register.php" method="post">
+        <table>
+            <tr>
+                <td><label for="nom">NOM<span class="u">*</span> :</label></td>
+                <td><input type="text" id="nom" placeholder="nom" required autofocus autocomplete="on"></td>
+            </tr>
+            <tr>
+                <td><label for="prenom">PRENOM<span class="u">*</span> :</label></td>
+                <td><input type="text" id="prenom" value="" placeholder="prenom" required></td>
+            </tr>
+            <tr>
+                <td><label for="age">AGE <span class="u">*</span>:</label></td>
+                <td><input type="text" id="age" value="12"></td>
+            </tr>
+            <tr>
+                <td><label for="email">EMAIL <span class="u">*</span>:</label></td>
+                <td><input type="email" id="email" value="a@gmail.com" readonly></td>
+            </tr>
+            <tr>
+                <td><label for="pass">PASSWORD <span class="u">*</span>:</label></td>
+                <td><input  type="password" id="password" value="************"></td>
+            </tr>
+            <tr>
+                <td><label for="code">code<span class="u">*</span> :</label></td>
+                <td><input type="text" id="code" placeholder="code" size="4" maxlength="3"></td>
+            </tr>
+            <tr>
+                <td><label for="NUMBER">NUMBER<span class="u">*</span> :</label></td>
+                <td><input type="number" id="NUMBER" max="20" min="1" step="1"></td>
+            </tr>
+            <tr>
+                <td><label for="range">range<span class="u">*</span> :</label></td>
+                <td><input type="range" id="range" max="100" min="0" step="50"></td>
+            </tr>
+            <tr>
+                <td><label for="DATE">DATE<span class="u">*</span> :</label></td>
+                <td><input type="date" id="DATE" min="1999-11-23" max="2020-11-23"></td>
+            </tr>
+            <tr>
+                <td><label for="color">color<span class="u">*</span> :</label></td>
+                <td><input type="color" id="color"></td>
+            </tr>
+            <tr>
+                <td><label for="DATE-TIME-LOCAL">DATE-TIME-LOCAL<span class="u">*</span> :</label></td>
+                <td><input type="datetime-local" id="DATE-TIME-LOCAL"></td>
+            </tr>
+            <tr>
+                <td><label for="DATE-TIME">DATE-TIME<span class="u">*</span> :</label></td>
+                <td><input type="datetime" id="DATE-TIME"></td>
+            </tr>
+            <tr>
+                <td><label for="MOIS">MOIS<span class="u">*</span> :</label></td>
+                <td><input type="month" id="MOIS"></td>
+            </tr>
+            <tr>
+                <td><label for="week">week<span class="u">*</span> :</label></td>
+                <td><input type="week" id="week"></td>
+            </tr>
+            <tr>
+                <td><label for="time"><span class="u">*</span> :</label></td>
+                <td><input type="time" id="time"></td>
+            </tr>
+            <tr>
+                <td><label for="tel">telephone<span class="u">*</span> :</label></td>
+                <td><input type="tel" id="tel" maxlength="13" value="+212"></td>
+            </tr>
+            <tr> 
+                <td><label for="search">SEARCH<span class="u">*</span> :</label></td>
+                <td><input type="search" id="search" placeholder="SEARCH"></td>
+            </tr>
+            <tr>
+                <td><label for="URL">url<span class="u">*</span> :</label></td>
+                <td><input type="url" id="URL" placeholder="URL"></td>
+            </tr>
+        </table>
+        <input type="checkbox" id="checkbox1"> 
+        <label for="checkbox1">HTML</label>
+        <input type="checkbox" id="checkbox2">
+        <label for="checkbox2">CSS</label>
+        <input type="checkbox" id="checkbox3">
+        <label for="checkbox3">JS</label>
+        <br>
+        <label for="homme">HOMME</label>
+        <input type="radio"name="genre" id="homme">
+        <label for="femme">FEMME</label>
+        <input type="radio"name="genre" id="femme">
+            
+        <button type="reset">reset</button>
+        <button type="submit">SEND</button>
+        
+        <textarea cols="20" rows="1" ></textarea>
+        <label for="skill">competences</label>
+        <select name="competences" id="skills" size="1">
+            <option value="">choisir</option>
+            <option value="html">html</option>
+            <option value="css">css</option>
+            <option value="js">js</option>
+            <option value="java">java</option>
+            <option value="bootstrap">bootstrap</option>
+            <option value="jquery">jquery</option>
+        </select>
+         <!--patternn === permet de controler un champ du formulaire (nest pas 100% SI ON VEUT 100% === js)-->
+         <input type="text" pattern="a-b">
+         <input type="password" pattern="">
+        
+       <fieldset>
+            <legend>profile</legend>
+                <label for="nom">nom</label>
+                <input type="text" id="nom" placeholder="nom">
+                <label for="prenom">prenom</label>
+                <input type="text" id="prenom" placeholder="prenom">
+                <label for="email">email</label>
+                <input type="email" id="email" placeholder="email">
+                <label for="password">password</label>
+                <input type="password" id="password" placeholder="password">
+       </fieldset>
+       <!--datalist --> 
+       <p>datalist</p>
+       <input list="cmc">
+       <datalist id="cmc">
+            <option value="marrakech"></option>
+            <option value="kasa"></option>
+            <option value="fes"></option>
+            <option value="meknes"></option>
+            <option value="ait ourir"></option>
+       </datalist>
+       <button type="submit">envoyer</button>
+
+    </form>
+    <h1 id="DEV">oubir</h1>
+    
+    
+</body>
+</html>
+
+
+
+
+
+
+
+

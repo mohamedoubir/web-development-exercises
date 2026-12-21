@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            gap:150PX;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: rgba(88, 88, 122, 0.863);
+        }
+        #fl{
+            display: flex;
+            gap: 20PX;
+        }
+        .box { width: 200px; height: 200px; background-image: url(interstellar-movie-explained.webp);background-size: cover; margin: 20px 0; transition: all 0.3s; } 
+        .active { background-image: url(INCEPTION.webp);background-size: cover; border-radius: 50%; } 
+        .highlight { border: 5px solid rgba(0, 68, 255, 0.904); } 
+        .hidden { display: none; } 
+        .large { width: 300px; height: 300px; } 
+        button { margin: 5px; padding: 10px 20px; cursor: pointer; } 
+    
+    </style>
+</head>
+<body>
+    <div id="box" class="box"></div>
+    <div id="fl">
+        <button id="btn-toggle">Basculer active</button> 
+        <button id="btn-add">Ajouter highlight</button> 
+        <button id="btn-remove">Retirer highlight</button> 
+        <button id="btn-toggle-hidden">Basculer caché</button> 
+        <button id="btn-large">Ajouter large</button> 
+    </div>
+    
+    <script src="script.js"></script>
+
+</body> 
+</html>

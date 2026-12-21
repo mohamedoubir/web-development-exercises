@@ -1,0 +1,13 @@
+/**{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}**/
+@font-face {
+    font-family: DEV;
+    src: url("./FONT/Worldstar.ttf");
+}
+#DEV{
+    font-family: "DEV";
+    font-style: oblique;
+    /* font-weight: 500; */
+}
+

@@ -1,0 +1,12 @@
+div{
+            background-color: bisque;
+        }
+
+        #div1{
+            color: aliceblue;
+            background-color: red;
+        }
+        .test{
+            background-color: green;
+            color: aliceblue;
+        }

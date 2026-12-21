@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "nom": "COMPUTER",
+        "prix": 8000
+    },
+    {
+        "id": 2,
+        "nom": "PHONE",
+        "prix": 4000
+    },
+    {
+        "id": 3,
+        "nom": "CALCULATRICE",
+        "prix": 800
+    },
+    {
+        "id": 4,
+        "nom": "CASQUE",
+        "prix": 500
+    },
+    {
+        "id": 5,
+        "nom": "SORIS",
+        "prix": 300
+    },
+    {
+        "id": 6,
+        "nom": "Laptop Dell XPS 15",
+        "prix": 15000
+    }
+]

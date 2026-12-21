@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="register.php">
+        <fieldset>
+            <legend>vos coordonnees</legend>
+            <table>
+                <tr>
+                    <td><label for="nom">nom</label></td>
+                    <td><input type="text"  id="nom"></td>
+                </tr>
+                <tr>
+                    <td><label for="prenom">prenom</label></td>
+                    <td><input type="text"  id="prenom"></td>
+                </tr>
+                <tr>
+                    <td><label for="date">date de naissance</label></td>
+                    <td><input type="date"  id="date"></td>
+                </tr>
+                <tr>
+                    <td><label for="mail">mail</label></td>
+                    <td><input type="email"  id="mail"></td>
+                </tr>
+                <tr>
+                    <td><label for="url">votre site</label></td>
+                    <td><input type="url"  id="url"></td>
+                </tr>
+                <tr>
+                    <td><label for="code">code</label></td>
+                    <td><input type="number"  id="code"></td>
+                </tr>
+                <tr>
+                    <td><label for="genre">genre</label></td>
+                    <td>
+                        <input type="radio"  id="femme" name="genre">
+                        <label for="femme">femme</label><br>
+                        <input type="radio"  id="homme" name="genre">
+                        <label for="homme">homme</label>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="pays">pays</label></td>
+                    <td><select name="pay" id="pays">
+                        <option value="">choisir</option>
+                        <option value="morroco">morroco</option>
+                    </select></td>
+                </tr>
+                
+            </table>
+        </fieldset>
+        <fieldset>
+            <legend>vos gout</legend>
+            <input type="checkbox" id="">
+            <label for="">trate aux fraises à la creme d'ammandes</label>
+            <input type="checkbox" id="">
+            <label for="">traite aux prunes</label>
+            <input type="checkbox" id="">
+            <label for="">traite rustique aux mirabelles de lorraine , noisette et miel</label><br>
+            <textarea rows="3" cols="50"></textarea>
+        </fieldset>
+        <fieldset>
+            <legend>envoyer nous votre photo</legend>
+            <input type="file">
+            <button type="reset">effacer</button>
+            <button type="submit">envoyer</button>
+        </fieldset>
+    </form>
+</body>
+</html>
